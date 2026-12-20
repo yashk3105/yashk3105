@@ -10,7 +10,7 @@ I build production AI applications, data platforms and the backend systems behin
 
 ### [Black Swan](https://github.com/yashk3105/black-swan)
 
-A personal project: a multi-agent AI platform that runs Claude, ChatGPT, Gemini and a local Qwen model as one system. It switches models when one runs out of usage, recovers jobs after a crash, and checks AI output before accepting it. Covered by more than 2,200 automated tests.
+A personal project: a multi-agent AI platform that runs Claude, ChatGPT, Gemini and a local Qwen model as one system. It switches models when one runs out of usage, recovers jobs after a crash, and checks AI output before accepting it. It also draws its own architecture map from the code and the live database, so the map stays current. Covered by more than 2,400 automated tests.
 
 `Python` `FastAPI` `PostgreSQL` `Next.js` `TypeScript` `MCP`
 

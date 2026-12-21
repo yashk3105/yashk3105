@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800"
+     height="184"
+     viewBox="0 0 800 184"
+     role="img"
+     aria-labelledby="title desc">
+
+  <title id="title">Black Swan</title>
+  <desc id="desc">
+    A black swan rests on a bronze line that bridges
+    an interruption and continues.
+  </desc>
+
+  <!-- Executive ivory -->
+  <rect x="1" y="1" width="798" height="182" rx="8" fill="#f7f4ee" stroke="#ddd5c7" stroke-width="1"/>
+
+  <!-- Editorial wordmark -->
+  <text x="40"
+        y="106"
+        fill="#1f1c17"
+        font-family="Georgia, 'Times New Roman', serif"
+        font-size="76"
+        font-weight="400"
+        letter-spacing="-2">Black <tspan font-style="italic">Swan</tspan></text>
+
+  <!-- Continuous baseline and recovery bridge -->
+  <g fill="none"
+     stroke="#8a6a3b"
+     stroke-width="2"
+     stroke-linecap="round">
+
+    <path d="M40 139 H472"/>
+
+    <path d="M472 139
+             C486 139 486 117 502 117
+             C518 117 518 139 532 139"/>
+
+    <path d="M532 139 H760"/>
+
+  </g>
+
+  <!-- Interruption and recovery checkpoints -->
+  <circle cx="472" cy="139" r="4.5"
+          fill="#f7f4ee"
+          stroke="#8a6a3b"
+          stroke-width="2"/>
+
+  <circle cx="532" cy="139" r="4.5"
+          fill="#8a6a3b"/>
+
+  <!-- Swan silhouette -->
+  <path fill="#1f1c17"
+        d="M580 46
+           C585 32 596 27 609 29
+           C631 31 642 50 634 70
+           C629 82 618 93 623 105
+           C642 81 675 82 714 60
+           C711 73 704 84 694 91
+           C714 89 731 83 746 73
+           C742 88 735 98 723 107
+           L751 100
+           C740 124 714 138 678 138
+           L638 138
+           C611 138 595 126 597 107
+           C599 90 617 79 621 62
+           C625 47 610 41 599 47
+           L588 51
+           Z"/>
+
+  <!-- Engraved feather details -->
+  <g fill="#f7f4ee">
+
+    <path d="M631 112
+             C662 112 685 98 702 80
+             C690 102 665 116 631 112
+             Z"/>
+
+    <path d="M653 124
+             C681 123 708 110 729 92
+             C714 113 686 126 653 124
+             Z"/>
+
+  </g>
+
+  <!-- Eye -->
+  <circle cx="595" cy="41" r="2.5" fill="#f7f4ee"/>
+
+  <!-- Bronze beak -->
+  <path fill="#8a6a3b"
+        d="M581 45
+           L590 51
+           L562 62
+           Q563 55 581 45
+           Z"/>
+
+  <!-- Water reflection -->
+  <g fill="none"
+     stroke="#8a6a3b"
+     stroke-width="1.5"
+     stroke-linecap="round">
+
+    <path d="M610 149 H720" opacity=".6"/>
+    <path d="M633 157 H695" opacity=".35"/>
+
+  </g>
+
+</svg>

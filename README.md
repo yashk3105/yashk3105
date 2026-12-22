@@ -55,7 +55,7 @@ These are personal projects, not connected to, sponsored by or endorsed by any e
 
 ## Code to read
 
-- [**Rate limiter**](https://github.com/yashk3105/rate-limiter): Python and Java, with tests, a saved benchmark and its limits
+- [**Rate limiter**](https://github.com/yashk3105/rate-limiter): Python and Java, with tests and a saved benchmark
 - [**Gold price forecasting**](https://github.com/yashk3105/mcx-gold-price-prediction): neural networks against a one-line baseline, and why the baseline won
 - [**GDP analysis**](https://github.com/yashk3105/gdp-analysis): which factors best explain a country's income
 - [**My website**](https://github.com/yashk3105/yashk3105.github.io): Next.js and TypeScript, with an architecture you can break and watch recover

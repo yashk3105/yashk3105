@@ -19,38 +19,41 @@
 
 I have 5+ years of experience building production AI, data platforms and the backend systems behind them, mostly in healthcare. I'm a Technical Lead at **IBM**. Before that, I was a Developer Senior at **Elevance Health**, where I built about 29 services used by 500+ technical employees.
 
-## Selected work
+## Projects
 
 <p align="center">
-  <a href="https://yashk3105.github.io/projects/agentic-ai-evaluation-observability/"><img alt="Agent evaluation: finds the one case that broke, even when the average score went up." src="./assets/evaluation.svg" width="410"></a>
-  <a href="https://github.com/yashk3105/black-swan"><img alt="Black Swan, a personal project: four AI models as one system. When one runs out, another takes over." src="./assets/black-swan.svg" width="410"></a>
+  <a href="https://github.com/yashk3105/black-swan"><img alt="Black Swan: four AI models as one system. When one runs out, another takes over." src="./assets/black-swan.svg" width="410"></a>
+  <a href="https://github.com/yashk3105/ai-team"><img alt="AI Team: six agents plan, build, review and test. Nothing is merged without me." src="./assets/ai-team.svg" width="410"></a>
+  <a href="https://github.com/yashk3105/mastery"><img alt="Mastery: Python practice where every answer decides the next question." src="./assets/mastery.svg" width="410"></a>
+  <a href="https://github.com/yashk3105/rate-limiter"><img alt="Rate limiter: one design in Python and Java, held to the same answers by shared tests. Refused requests get a 429 and a time to retry." src="./assets/rate-limiter.svg" width="410"></a>
+</p>
+
+These are personal projects, not connected to, sponsored by or endorsed by any employer. I built these with AI coding agents. I set the requirements, made the design decisions and reviewed the results. Each picture opens the full story.
+
+## At work
+
+<p align="center">
+  <a href="https://yashk3105.github.io/projects/agentic-ai-evaluation-observability/"><picture><source media="(max-width: 600px)" srcset="./assets/evaluation.svg"><img alt="Agent evaluation: finds the one case that broke, even when the average score went up." src="./assets/evaluation-wide.svg" width="828"></picture></a>
   <a href="https://yashk3105.github.io/projects/clinical-agentic-ai-platform/"><img alt="Clinical AI agents: explain data discrepancies while patient data stays inside Snowflake." src="./assets/clinical.svg" width="410"></a>
   <a href="https://yashk3105.github.io/projects/claims-automation-analytics/"><img alt="Claims processing on AWS: moved piece by piece while the existing system kept running." src="./assets/claims.svg" width="410"></a>
 </p>
 
-Each picture opens the full story, with the architecture and the decisions behind it.
+## What I can do, and where to see it
 
-## What happens when a model stops mid-task?
-
-[**Black Swan**](https://github.com/yashk3105/black-swan) is my personal project. It runs Claude, ChatGPT, Gemini and a local Qwen model as one system.
-
-- **A model reaches its limit:** another one takes over.
-- **The system crashes:** the job resumes from its last checkpoint.
-- **An AI gives an answer:** it isn't accepted until it has been checked.
-
-It's covered by **2,600+ automated tests** and built with Python, FastAPI, PostgreSQL, Next.js and TypeScript.
-
-## What I work with
-
-| Area | Tools |
+| Skill | Where to see it |
 |---|---|
-| **AI** | Claude on Amazon Bedrock, LangChain, multi-agent systems, MCP, local models |
-| **Backend** | Python, FastAPI, Java, PostgreSQL |
-| **Data** | Snowflake, Databricks, Teradata, AWS Glue |
-| **Frontend** | Next.js, React, TypeScript, Streamlit |
+| **Coordinating AI agents** | [AI Team](https://github.com/yashk3105/ai-team#how-a-task-moves): agents that write tests first, check each other and stop for a person |
+| **Keeping AI systems running** | [Black Swan](https://github.com/yashk3105/black-swan#hard-problems-and-how-i-solved-them): model fallback, checkpoints and a job queue that survives crashes |
+| **Checking AI output** | [Black Swan](https://github.com/yashk3105/black-swan#3-not-trusting-model-output): code checks first, then a review by a different model |
+| **Limiting what agents can do** | [AI Team](https://github.com/yashk3105/ai-team#hard-problems-and-how-i-solved-them): an allow-list before every action, and a sandbox without internet |
+| **Backend design** | [Rate limiter](https://github.com/yashk3105/rate-limiter#readme): two algorithms, Redis, and what happens when Redis is down |
+| **Product and interface** | [Mastery](https://github.com/yashk3105/mastery#screenshots): a learning app that adapts to each answer and explains why |
+
+**Tools I use:** Python, Java, TypeScript, FastAPI, PostgreSQL, Redis, Next.js, React, Claude on Amazon Bedrock, LangChain, MCP, local models, Snowflake, Databricks, Teradata, AWS Glue and Streamlit.
 
 ## Code to read
 
+- [**Rate limiter**](https://github.com/yashk3105/rate-limiter): Python and Java, with tests, a saved benchmark and its limits
 - [**Gold price forecasting**](https://github.com/yashk3105/mcx-gold-price-prediction): neural networks against a one-line baseline, and why the baseline won
 - [**GDP analysis**](https://github.com/yashk3105/gdp-analysis): which factors best explain a country's income
 - [**My website**](https://github.com/yashk3105/yashk3105.github.io): Next.js and TypeScript, with an architecture you can break and watch recover

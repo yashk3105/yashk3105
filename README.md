@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/hero-phone.svg">
-    <img alt="Yash Khairnar, Technical Lead at IBM, AI Engineer and Forward Deployed Engineer in Atlanta. I build AI systems that recover when something breaks, and catch regressions before release." src="./assets/hero.svg" width="840">
+    <img alt="Yash Khairnar, Technical Lead at IBM, AI Engineer and Forward Deployed Engineer in Atlanta. I make AI reliable enough to depend on, then I show the proof: 34 tasks built by my AI agents and approved by me, 500+ agent actions refused by a guard, and 2,613 automated tests on my AI platform." src="./assets/hero.svg" width="840">
   </picture>
 </p>
 
@@ -17,20 +17,22 @@
   <a href="mailto:yashk3105@gmail.com">Email</a>
 </p>
 
-I have 5+ years of experience building production AI, data platforms and the backend systems behind them, mostly in healthcare. I'm a Technical Lead at **IBM**. Before that, I was a Developer Senior at **Elevance Health**, where I built about 29 services used by 500+ technical employees.
+Companies want AI to do real work, but nobody can depend on output that wasn't checked. I build the checks, limits and records that make it dependable.
+
+I'm a Technical Lead at **IBM**, where I built the evaluation that catches an AI agent's regressions before release. Before that I was a Developer Senior at **Elevance Health**, where I built about 29 services used by 500+ technical employees.
 
 ## Projects
 
+**Don't take my word for it, try to break them:** [play an AI agent and try to cheat](https://yashk3105.github.io/ai-team/), [answer questions that adapt to you](https://yashk3105.github.io/mastery/), or [flood a rate limiter](https://yashk3105.github.io/rate-limiter/).
+
 <p align="center">
-  <a href="https://github.com/yashk3105/black-swan"><img alt="Black Swan. The problem: AI work stops when one provider runs out, and wrong answers slip through. What it does: four models as one system. Another takes over, and a different one checks the result." src="./assets/black-swan.svg" width="410"></a>
-  <a href="https://github.com/yashk3105/ai-team"><img alt="AI Team. The problem: AI writes code faster than people can check it, and says it is done when it is not. What it does: different agents build and check, with proof on record. Nothing is merged without me." src="./assets/ai-team.svg" width="410"></a>
-  <a href="https://github.com/yashk3105/mastery"><img alt="Mastery. The problem: training gives everyone the same course, and only shows who finished it. What it does: every answer decides the next question, and every mistake gets a reason." src="./assets/mastery.svg" width="410"></a>
-  <a href="https://github.com/yashk3105/rate-limiter"><img alt="Rate limiter. The problem: one client can slow a service down for everyone, or run up its bill. What it does: decides who may go on, and says when to come back. Same answers in Python and Java." src="./assets/rate-limiter.svg" width="410"></a>
+  <a href="https://github.com/yashk3105/black-swan"><img alt="Black Swan, a multi-model AI workflow platform. The problem: AI work stops when one provider runs out, and wrong answers slip through. What it does: four models as one system. Another takes over, and a different one checks the result. The proof: 2,613 automated tests, all passing when counted on December 21, 2026." src="./assets/black-swan.svg" width="410"></a>
+  <a href="https://github.com/yashk3105/ai-team"><img alt="AI Team. The problem: AI writes code faster than people can check it, and says it is done when it is not. What it does: eight roles build and check each other, with proof on record. Nothing is merged without me. The proof: 34 tasks approved across four projects, and 500+ actions refused by the guard." src="./assets/ai-team.svg" width="410"></a>
+  <a href="https://github.com/yashk3105/mastery"><img alt="Mastery. The problem: training gives everyone the same course, and only shows who finished it. What it does: every answer decides the next question, and every mistake gets a reason. The proof: 118 lessons and 592 questions, and every example is run before it is published." src="./assets/mastery.svg" width="410"></a>
+  <a href="https://github.com/yashk3105/rate-limiter"><img alt="Rate limiter. The problem: one client can slow a service down for everyone, or run up its bill. What it does: decides who may go on, and says when to come back. Same answers in Python and Java. The proof: under the same limit of 10 in 10 seconds, one rule let 19 through and the other 10." src="./assets/rate-limiter.svg" width="410"></a>
 </p>
 
-These are personal projects, not connected to, sponsored by or endorsed by any employer. I built these with AI coding agents. I set the requirements, made the design decisions and reviewed the results. Each picture opens the full story.
-
-**Try them in your browser:** [play an AI agent and try to cheat](https://yashk3105.github.io/ai-team/), [answer questions that adapt to you](https://yashk3105.github.io/mastery/), or [flood a rate limiter](https://yashk3105.github.io/rate-limiter/).
+Each picture opens the full story. Counted on December 23, 2026, unless the card says otherwise. These are personal projects, not connected to, sponsored by or endorsed by any employer. I built them with AI coding agents: I set the requirements, made the design decisions and reviewed the results.
 
 ## At work
 
@@ -40,16 +42,16 @@ These are personal projects, not connected to, sponsored by or endorsed by any e
   <a href="https://yashk3105.github.io/projects/claims-automation-analytics/"><img alt="Claims processing on AWS: moved piece by piece while the existing system kept running." src="./assets/claims.svg" width="410"></a>
 </p>
 
-## What I can do, and where to see it
+## What you get, and where to see it
 
-| Skill | Where to see it |
+| What you get | Where to see it |
 |---|---|
-| **Coordinating AI agents** | [AI Team](https://github.com/yashk3105/ai-team#how-a-task-moves): agents that write tests first, check each other and stop for a person |
-| **Keeping AI systems running** | [Black Swan](https://github.com/yashk3105/black-swan#hard-problems-and-how-i-solved-them): model fallback, checkpoints and a job queue that survives crashes |
-| **Checking AI output** | [Black Swan](https://github.com/yashk3105/black-swan#3-not-trusting-model-output): code checks first, then a review by a different model |
-| **Limiting what agents can do** | [AI Team](https://github.com/yashk3105/ai-team#the-details): an allow-list before every action, and a sandbox without internet |
-| **Backend design** | [Rate limiter](https://github.com/yashk3105/rate-limiter#readme): two algorithms, Redis, and what happens when Redis is down |
-| **Product and interface** | [Mastery](https://github.com/yashk3105/mastery#see-it): a learning app that adapts to each answer and explains why |
+| **AI agents that can be trusted with real work** | [AI Team](https://github.com/yashk3105/ai-team#how-a-task-moves): eight roles that write tests first, check each other, learn from their mistakes and stop for a person |
+| **AI that keeps working when a provider fails** | [Black Swan](https://github.com/yashk3105/black-swan#hard-problems-and-how-i-solved-them): model fallback, checkpoints and a job queue that survives crashes |
+| **No unchecked AI output** | [Black Swan](https://github.com/yashk3105/black-swan#3-not-trusting-model-output): code checks first, then a review by a different model |
+| **Agents that stay inside their limits** | [AI Team](https://github.com/yashk3105/ai-team#the-details): an allow-list before every action, and a sandbox without internet |
+| **Services protected from overload** | [Rate limiter](https://github.com/yashk3105/rate-limiter#readme): two algorithms, Redis, and what happens when Redis is down |
+| **Products people can use** | [Mastery](https://github.com/yashk3105/mastery#see-it): a learning app that adapts to each answer and explains why |
 
 **Tools I use:** Python, Java, TypeScript, FastAPI, PostgreSQL, Redis, Next.js, React, Claude on Amazon Bedrock, LangChain, MCP, local models, Snowflake, Databricks, Teradata, AWS Glue and Streamlit.
 

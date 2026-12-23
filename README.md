@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/hero-phone.svg">
-    <img alt="Yash Khairnar, Technical Lead at IBM, AI Engineer and Forward Deployed Engineer in Atlanta. I make AI reliable enough to depend on, then I show the proof: 34 tasks built by my AI agents and approved by me, 500+ agent actions refused by a guard, and 2,613 automated tests on my AI platform." src="./assets/hero.svg" width="840">
+    <img alt="Yash Khairnar, Technical Lead at IBM, AI Engineer and Forward Deployed Engineer in Atlanta. I make AI reliable enough to depend on, then I show the proof: about 29 services I built, used by 500+ technical employees, 34 tasks built by my AI agents and approved by me, and 2,613 automated tests on my AI platform." src="./assets/hero.svg" width="840">
   </picture>
 </p>
 
@@ -27,7 +27,7 @@ I'm a Technical Lead at **IBM**, where I built the evaluation that catches an AI
 
 <p align="center">
   <a href="https://github.com/yashk3105/black-swan"><img alt="Black Swan, a multi-model AI workflow platform. The problem: AI work stops when one provider runs out, and wrong answers slip through. What it does: four models as one system. Another takes over, and a different one checks the result. The proof: 2,613 automated tests, all passing when counted on December 21, 2026." src="./assets/black-swan.svg" width="410"></a>
-  <a href="https://github.com/yashk3105/ai-team"><img alt="AI Team. The problem: AI writes code faster than people can check it, and says it is done when it is not. What it does: eight roles build and check each other, with proof on record. Nothing is merged without me. The proof: 34 tasks approved across four projects, and 500+ actions refused by the guard." src="./assets/ai-team.svg" width="410"></a>
+  <a href="https://github.com/yashk3105/ai-team"><img alt="AI Team. The problem: AI writes code faster than people can check it, and says it is done when it is not. What it does: eight roles build and check each other, with proof on record. Nothing is merged without my approval. The proof: 34 tasks approved across four projects. The team can't approve its own work." src="./assets/ai-team.svg" width="410"></a>
   <a href="https://github.com/yashk3105/mastery"><img alt="Mastery. The problem: training gives everyone the same course, and only shows who finished it. What it does: every answer decides the next question, and every mistake gets a reason. The proof: 118 lessons and 592 questions, and every example is run before it is published." src="./assets/mastery.svg" width="410"></a>
   <a href="https://github.com/yashk3105/rate-limiter"><img alt="Rate limiter. The problem: one client can slow a service down for everyone, or run up its bill. What it does: decides who may go on, and says when to come back. Same answers in Python and Java. The proof: under the same limit of 10 in 10 seconds, one rule let 19 through and the other 10." src="./assets/rate-limiter.svg" width="410"></a>
 </p>
@@ -46,7 +46,7 @@ Each picture opens the full story. Counted on December 23, 2026, unless the card
 
 | What you get | Where to see it |
 |---|---|
-| **AI agents that can be trusted with real work** | [AI Team](https://github.com/yashk3105/ai-team#how-a-task-moves): eight roles that write tests first, check each other, learn from their mistakes and stop for a person |
+| **AI agents that can be trusted with real work** | [AI Team](https://github.com/yashk3105/ai-team#how-a-task-moves): eight roles that write tests first, check each other, learn from their mistakes and can't approve or merge their own work |
 | **AI that keeps working when a provider fails** | [Black Swan](https://github.com/yashk3105/black-swan#hard-problems-and-how-i-solved-them): model fallback, checkpoints and a job queue that survives crashes |
 | **No unchecked AI output** | [Black Swan](https://github.com/yashk3105/black-swan#3-not-trusting-model-output): code checks first, then a review by a different model |
 | **Agents that stay inside their limits** | [AI Team](https://github.com/yashk3105/ai-team#the-details): an allow-list before every action, and a sandbox without internet |

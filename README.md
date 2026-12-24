@@ -23,7 +23,7 @@ I'm a Technical Lead at **IBM**, where I built the evaluation that catches an AI
 
 ## Projects
 
-**Don't take my word for it, try to break them:** [get a wrong figure past the check](https://yashk3105.github.io/veriledger/), [play an AI agent and try to cheat](https://yashk3105.github.io/ai-team/), [answer questions that adapt to you](https://yashk3105.github.io/mastery/), or [flood a rate limiter](https://yashk3105.github.io/rate-limiter/).
+**Don't take my word for it, try to break them:** [get a wrong figure past the check](https://yashk3105.github.io/veriledger/), [pull the plug on an AI model](https://yashk3105.github.io/black-swan/), [play an AI agent and try to cheat](https://yashk3105.github.io/ai-team/), [answer questions that adapt to you](https://yashk3105.github.io/mastery/), or [flood a rate limiter](https://yashk3105.github.io/rate-limiter/).
 
 <p align="center">
   <a href="https://github.com/yashk3105/veriledger"><picture><source media="(max-width: 600px)" srcset="./assets/veriledger.svg"><img alt="VeriLedger, for finance and audit. The problem: a wrong number in a report looks just like a right one, and nobody has time to check them all. What it does: Claude finds the source of every figure, and code checks the quote and does the sum again. The proof: 173 figures in a test, all 41 wrong ones caught, none passed as right." src="./assets/veriledger-wide.svg" width="828"></picture></a>

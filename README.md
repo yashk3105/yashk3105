@@ -23,16 +23,17 @@ I'm a Technical Lead at **IBM**, where I built the evaluation that catches an AI
 
 ## Projects
 
-**Don't take my word for it, try to break them:** [play an AI agent and try to cheat](https://yashk3105.github.io/ai-team/), [answer questions that adapt to you](https://yashk3105.github.io/mastery/), or [flood a rate limiter](https://yashk3105.github.io/rate-limiter/).
+**Don't take my word for it, try to break them:** [get a wrong figure past the check](https://yashk3105.github.io/veriledger/), [play an AI agent and try to cheat](https://yashk3105.github.io/ai-team/), [answer questions that adapt to you](https://yashk3105.github.io/mastery/), or [flood a rate limiter](https://yashk3105.github.io/rate-limiter/).
 
 <p align="center">
+  <a href="https://github.com/yashk3105/veriledger"><picture><source media="(max-width: 600px)" srcset="./assets/veriledger.svg"><img alt="VeriLedger, for finance and audit. The problem: a wrong number in a report looks just like a right one, and nobody has time to check them all. What it does: Claude finds the source of every figure, and code checks the quote and does the sum again. The proof: 173 figures in a test, all 41 wrong ones caught, none passed as right." src="./assets/veriledger-wide.svg" width="828"></picture></a>
   <a href="https://github.com/yashk3105/black-swan"><img alt="Black Swan, a multi-model AI workflow platform. The problem: AI work stops when one provider runs out, and wrong answers slip through. What it does: four models as one system. Another takes over, and a different one checks the result. The proof: 2,613 automated tests, all passing when counted on December 21, 2026." src="./assets/black-swan.svg" width="410"></a>
   <a href="https://github.com/yashk3105/ai-team"><img alt="AI Team. The problem: AI writes code faster than people can check it, and says it is done when it is not. What it does: eight roles build and check each other, with proof on record. Nothing is merged without my approval. The proof: 34 tasks approved across four projects. The team can't approve its own work." src="./assets/ai-team.svg" width="410"></a>
   <a href="https://github.com/yashk3105/mastery"><img alt="Mastery. The problem: training gives everyone the same course, and only shows who finished it. What it does: every answer decides the next question, and every mistake gets a reason. The proof: 118 lessons and 592 questions, and every example is run before it is published." src="./assets/mastery.svg" width="410"></a>
   <a href="https://github.com/yashk3105/rate-limiter"><img alt="Rate limiter. The problem: one client can slow a service down for everyone, or run up its bill. What it does: decides who may go on, and says when to come back. Same answers in Python and Java. The proof: under the same limit of 10 in 10 seconds, one rule let 19 through and the other 10." src="./assets/rate-limiter.svg" width="410"></a>
 </p>
 
-Each picture opens the full story. Counted on December 23, 2026, unless the card says otherwise. These are personal projects, not connected to, sponsored by or endorsed by any employer. I built them with AI coding agents: I set the requirements, made the design decisions and reviewed the results.
+Each picture opens the full story. Counted on December 23, 2026, unless the card says otherwise; VeriLedger was tested on December 24. These are personal projects, not connected to, sponsored by or endorsed by any employer. I built them with AI coding agents: I set the requirements, made the design decisions and reviewed the results.
 
 ## At work
 
@@ -46,6 +47,7 @@ Each picture opens the full story. Counted on December 23, 2026, unless the card
 
 | What you get | Where to see it |
 |---|---|
+| **Figures checked before a report goes out** | [VeriLedger](https://github.com/yashk3105/veriledger#what-you-get): every figure checked against the source, with a proof that a second person can confirm |
 | **AI agents that can be trusted with real work** | [AI Team](https://github.com/yashk3105/ai-team#how-a-task-moves): eight roles that write tests first, check each other, learn from their mistakes and can't approve or merge their own work |
 | **AI that keeps working when a provider fails** | [Black Swan](https://github.com/yashk3105/black-swan#hard-problems-and-how-i-solved-them): model fallback, checkpoints and a job queue that survives crashes |
 | **No unchecked AI output** | [Black Swan](https://github.com/yashk3105/black-swan#3-not-trusting-model-output): code checks first, then a review by a different model |
@@ -57,6 +59,7 @@ Each picture opens the full story. Counted on December 23, 2026, unless the card
 
 ## Code to read
 
+- [**VeriLedger**](https://github.com/yashk3105/veriledger): Python, with the test drafts, their key and the saved results
 - [**Rate limiter**](https://github.com/yashk3105/rate-limiter): Python and Java, with tests and a saved benchmark
 - [**Gold price forecasting**](https://github.com/yashk3105/mcx-gold-price-prediction): neural networks against a one-line baseline, and why the baseline won
 - [**GDP analysis**](https://github.com/yashk3105/gdp-analysis): which factors best explain a country's income

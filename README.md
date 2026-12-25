@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/hero-phone.svg">
-    <img alt="Yash Khairnar, Technical Lead at IBM, AI Engineer and Forward Deployed Engineer in Atlanta. I make AI reliable enough to depend on, then I show the proof: about 29 services I built, used by 500+ technical employees, 34 tasks built by my AI agents and approved by me, and 2,613 automated tests on my AI platform." src="./assets/hero.svg" width="840">
+    <img alt="Yash Khairnar, Technical Lead at IBM, AI Engineer and Forward Deployed Engineer in Atlanta. AI systems that regulated enterprises can audit and rely on. In figures: about 29 services I built, used by 500+ technical employees, 34 tasks built by my AI agents and approved by me, and 2,613 automated tests on my AI platform." src="./assets/hero.svg" width="840">
   </picture>
 </p>
 
@@ -17,7 +17,7 @@
   <a href="mailto:yashk3105@gmail.com">Email</a>
 </p>
 
-Companies want AI to do real work, but nobody can depend on output that wasn't checked. I build the checks, limits and records that make it dependable.
+Enterprises want AI in production, but can't rely on output that nobody has checked. I build the checks, limits and records that make it auditable and dependable.
 
 I'm a Technical Lead at **IBM**, where I built the evaluation that catches an AI agent's regressions before release. Before that I was a Developer Senior at **Elevance Health**, where I built about 29 services used by 500+ technical employees.
 

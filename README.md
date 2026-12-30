@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/hero-phone.svg">
-    <img alt="Yash Khairnar, Technical Lead at IBM, AI Engineer and Forward Deployed Engineer in Atlanta. AI systems that regulated enterprises can audit and rely on. In figures: about 29 services I built, used by 500+ technical employees, 34 tasks built by my AI agents and approved by me, and 2,613 automated tests on my AI platform." src="./assets/hero.svg" width="840">
+    <img alt="Yash Khairnar, Technical Lead at IBM, AI Engineer and Forward Deployed Engineer in Atlanta. AI systems that regulated enterprises can audit and rely on. At Elevance Health, before IBM: about 29 services I built, used by 500+ technical employees. In my personal projects: 34 tasks built by my AI agents and approved by me, and 2,613 automated tests on my AI platform." src="./assets/hero.svg" width="840">
   </picture>
 </p>
 
@@ -20,6 +20,19 @@
 Enterprises want AI in production, but can't rely on output that nobody has checked. I build the checks, limits and records that make it auditable and dependable.
 
 I'm a Technical Lead at **IBM**, where I built the evaluation that catches an AI agent's regressions before release. Before that I was a Developer Senior at **Elevance Health**, where I built about 29 services used by 500+ technical employees.
+
+## Judge the work in a minute
+
+Six skills, one project for each, and one link where you can check the figure.
+
+| Skill | What I built | Evidence | Check it |
+|---|---|---|---|
+| **Multi-agent orchestration** | **AI Team:** eight AI roles plan, test, build and review software. Nothing is merged without my approval | 34 tasks approved across four projects; a check sent work back 35 times | [Measured facts](https://github.com/yashk3105/ai-team#measured-facts) |
+| **Agent harness and permissions** | **The guard in AI Team:** an allow-list before every action, and a sandbox for the code | 72 recorded answers of the real guard, shown on the page | [Try to cheat](https://yashk3105.github.io/ai-team/) |
+| **Agent evaluation** | **Agent test lab:** runs the old and the new version of an agent on the same 61 cases, ten times each, and says whether to release | 9 of 9 planted faults flagged, no alarm on 4 harmless changes (invented shop, scripted model) | [See all 13 changes](https://yashk3105.github.io/agent-test-lab/) |
+| **Reliable systems** | **Rate limiter:** two algorithms in Python and Java, with a shared limit through Redis | 113 Python tests and the Java suite pass; both languages agree on 13 shared cases | [Read the tests](https://github.com/yashk3105/rate-limiter/tree/main/tests) |
+| **Verified AI output** | **VeriLedger:** an AI reviewer finds the source of each figure in a report; code checks the quote and does the sum again | 173 figures: all 41 wrong ones caught, none passed as right | [Method and results](https://github.com/yashk3105/veriledger/blob/main/docs/EVIDENCE.md) |
+| **Full-stack product work** | **Mastery:** a learning app in Next.js, FastAPI and PostgreSQL that adapts to every answer | 118 lessons and 592 questions; every example is run before it is published | [How it works](https://github.com/yashk3105/mastery#the-details) |
 
 ## Projects
 
@@ -46,27 +59,15 @@ Each picture opens the live page, where you can try the project; the code or the
   <a href="https://yashk3105.github.io/projects/claims-automation-analytics/"><img alt="Claims processing on AWS: moved piece by piece while the existing system kept running." src="./assets/claims.svg" width="410"></a>
 </p>
 
-## What you get, and where to see it
-
-| What you get | Where to see it |
-|---|---|
-| **Figures checked before a report goes out** | [VeriLedger](https://yashk3105.github.io/veriledger/): every figure checked against the source, with a proof that a second person can confirm |
-| **AI agents that can be trusted with real work** | [AI Team](https://github.com/yashk3105/ai-team#how-a-task-moves): eight roles that write tests first, check each other, learn from their mistakes and can't approve or merge their own work |
-| **A release decision for every new AI agent version** | [Agent test lab](https://yashk3105.github.io/agent-test-lab/): old and new on the same 61 cases, judged by fixed rules; a scripted model in an invented shop |
-| **AI that keeps working when a provider fails** | [Black Swan](https://github.com/yashk3105/black-swan#hard-problems-and-how-i-solved-them): model fallback, checkpoints and a job queue that survives crashes |
-| **Counts that stay right when a worker dies** | [Event pipeline](https://yashk3105.github.io/event-pipeline/): Python and PostgreSQL, for events that arrive twice, late or out of order; the page is a simulation |
-| **Numbers that say which one is unusual** | [The Climb](https://yashk3105.github.io/the-climb-demo/): market figures against their own usual, and no forecast; the page asks what is unusual today, in one sector and in a year of an invented market |
-| **No unchecked AI output** | [Black Swan](https://github.com/yashk3105/black-swan#3-not-trusting-model-output): code checks first, then a review by a different model |
-| **Agents that stay inside their limits** | [AI Team](https://github.com/yashk3105/ai-team#the-details): an allow-list before every action, and a sandbox without internet |
-| **Services protected from overload** | [Rate limiter](https://github.com/yashk3105/rate-limiter#readme): two algorithms, Redis, and what happens when Redis is down |
-| **Products people can use** | [Mastery](https://github.com/yashk3105/mastery#see-it): a learning app that adapts to each answer and explains why |
-
 **Tools I use:** Python, Java, TypeScript, FastAPI, PostgreSQL, Redis, Next.js, React, AI reviewers on Amazon Bedrock, LangChain, MCP, local models, Snowflake, Databricks, Teradata, AWS Glue and Streamlit.
 
 ## Code to read
 
 - [**VeriLedger**](https://github.com/yashk3105/veriledger): Python, with the test drafts, their key and the saved results
 - [**Rate limiter**](https://github.com/yashk3105/rate-limiter): Python and Java, with tests and a saved benchmark
+- [**AI Team: the guard and its rules**](https://github.com/yashk3105/ai-team/tree/main/code#readme): JavaScript, what an agent may do, the sandbox, and why "done" needs proof
+- [**Black Swan: queue, router and review**](https://github.com/yashk3105/black-swan/tree/main/code#readme): Python and PostgreSQL, work that survives a crash or a used-up model
+- [**Black Swan demo**](https://github.com/yashk3105/black-swan/blob/main/tests/engine.test.mjs): JavaScript, the rules for switching models and reviewing, with a test of 20,000 random runs
 - [**The Climb demo**](https://github.com/yashk3105/the-climb-demo): plain JavaScript, with the generator of its invented market and the tests of its sums
 - [**Gold price forecasting**](https://github.com/yashk3105/mcx-gold-price-prediction): neural networks against a one-line baseline, and why the baseline won
 - [**GDP analysis**](https://github.com/yashk3105/gdp-analysis): which factors best explain a country's income
